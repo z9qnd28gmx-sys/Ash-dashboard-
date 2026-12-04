@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASH | Personal AI</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080d16;
+  color: #f4f8ff;
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h1 { letter-spacing: 8px; color: #83cfff; }
+.status { color: #66e6ad; font-size: 12px; }
+main { max-width: 700px; margin: 35px auto; text-align: center; }
+.core {
+  width: 175px;
+  height: 175px;
+  border: 2px solid #56baff;
+  border-radius: 50%;
+  margin: 35px auto;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 35px #1677c966, inset 0 0 30px #1677c944;
+  animation: pulse 3s infinite;
+}
+.core span { font-size: 48px; color: #a8e1ff; }
+@keyframes pulse {
+  50% { box-shadow: 0 0 60px #168bff99; }
+}
+.panel {
+  background: #121e30;
+  border: 1px solid #243c59;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 14px 0;
+  text-align: left;
+}
+h2 { color: #83cfff; font-size: 17px; }
+button {
+  background: #1768a9;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>ASH</h1>
+  <div class="status">● SYSTEM ONLINE</div>
+</header>
+<main>
+  <p>PERSONAL INTELLIGENCE SYSTEM</p>
+  <div class="core"><span>ASH</span></div>
+  <h2>Good evening, Tariq.</h2>
+  <p>All dashboard systems are standing by, Sir.</p>
+  <div class="panel">
+    <h2>AI CORE</h2>
+    Awaiting connection
+  </div>
+  <div class="panel">
+    <h2>MEMORY</h2>
+    Central memory system — not connected
+  </div>
+  <div class="panel">
+    <h2>DEVICE NETWORK</h2>
+    iPhone · iPad · Alexa (planned)
+  </div>
+  <div class="panel">
+    <h2>SYSTEM CONTROLS</h2>
+    <button onclick="alert('ASH interface is operational, Sir.')">
+      Run system check
+    </button>
+  </div>
+</main>
+</body>
+</html>
